@@ -1,0 +1,6 @@
+{
+  "name": "Aarav Menon — Portfolio",
+  "description": "Futuristic dark-mode personal portfolio featuring glassmorphism, ambient floating motion, 3D-tilt project cards, interactive skill filtering, and magnetic contact links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
